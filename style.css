@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url(./image\ 2.png) no-repeat center/cover;
+    height: 100vh;
+}
+
+li {
+    color: yellow;
+    font-family: "Nosifer", sans-serif;
+    margin-top: 80px;
+    margin-left: 100px;
+
+
+}
+
+ul {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+
+li:hover {
+    color: red;
+}
+
+.box {
+       font-family: "Nosifer", sans-serif;
+    border: 5px solid black;
+    width: 400px;
+    height: 70px;
+    background: linear-gradient(90deg, rgba(245, 194, 44, 0.96) 0%, #64AA58 28%, #FAFF00 58.5%, #D92E23 100%);
+    margin: auto;
+    margin-left: 700px;
+    margin-top: 300px;
+
+}
+
+.ddd {
+    font-family: "Nosifer", sans-serif;
+    width: 5px;
+    height: 10px;
+}
+
+.brat {
+    color: yellow;
+    font-family: "Nosifer", sans-serif;
+    margin-top: 10px;
+    margin-left: 700px;
+}
